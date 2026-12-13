@@ -1,18 +1,16 @@
-// Representa um minigame do MCC (ex.: Parkour Warrior, Sky Battle).
-// Regras, mapa e melhor run nao vem da API: serao lidos dos dados locais (issue #10).
 public class Jogo {
     private String nome;
     private String regras;
-    private String mapa;            // nome ou caminho da imagem do mapa
-    private String recordista;      // quem fez a melhor run
-    private int melhorPontuacao;    // pontuacao da melhor run
+    private String mapa;           
+    private String recordista;      
+    private int melhorPontuacao;    
 
     public Jogo(String nome, String regras, String mapa, String recordista, int melhorPontuacao) {
         this.nome = nome;
         this.regras = regras;
         this.mapa = mapa;
         this.recordista = recordista;
-        setMelhorPontuacao(melhorPontuacao); // usa o setter para validar o valor
+        setMelhorPontuacao(melhorPontuacao); 
     }
 
     public String getNome() {
@@ -53,7 +51,7 @@ public class Jogo {
         this.melhorPontuacao = melhorPontuacao;
     }
 
-    // Atualiza o recorde apenas se a nova pontuacao for maior que a atual
+    
     public boolean registrarRun(String jogador, int pontuacao) {
         if (pontuacao > melhorPontuacao) {
             setMelhorPontuacao(pontuacao);
