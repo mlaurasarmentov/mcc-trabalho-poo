@@ -1,0 +1,23 @@
+[
+  {
+    "nome": "Parkour Warrior",
+    "regras": "Complete o percurso de parkour passando pelos checkpoints. Quem chega mais longe no tempo limite ganha mais moedas.",
+    "mapa": "parkour-warrior.png",
+    "recordista": "A definir",
+    "melhorPontuacao": 0
+  },
+  {
+    "nome": "Battle Box",
+    "regras": "Times se enfrentam em arenas pequenas. Vence a rodada o time que eliminar o adversário ou dominar o centro da arena.",
+    "mapa": "battle-box.png",
+    "recordista": "A definir",
+    "melhorPontuacao": 0
+  },
+  {
+    "nome": "Sky Battle",
+    "regras": "Todos começam em ilhas no céu. Colete recursos, sobreviva à borda que se fecha e elimine os outros jogadores.",
+    "mapa": "sky-battle.png",
+    "recordista": "A definir",
+    "melhorPontuacao": 0
+  }
+]
