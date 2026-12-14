@@ -1,4 +1,11 @@
-package mcc;
+package br.mcc.site;
+
+import br.mcc.site.modelos.Campeonato;
+import br.mcc.site.modelos.Participante;
+import br.mcc.site.modelos.Jogador;
+import br.mcc.site.modelos.Rodada;
+import br.mcc.site.modelos.Posicao;
+import br.mcc.site.modelos.FinalDodgebolt;
 
 import java.io.IOException;
 import java.util.List;
@@ -10,9 +17,16 @@ public class Main {
         boolean online = args.length > 0 && "--online".equals(args[0]);
 
         try {
-            Campeonato campeonato = online ? leitor.consultarApi() : leitor.lerLocal();
+            Campeonato campeonato;
+            if (online) {
+                campeonato = leitor.consultarApi();
+            } else {
+                campeonato = leitor.lerLocal();
+            }
             exibirRanking(campeonato);
-            consultarRodadas(campeonato);
+            try (Scanner entrada = new Scanner(System.in)) {
+                consultarRodadas(campeonato, entrada);
+            }
         } catch (IOException | IllegalArgumentException erro) {
             System.err.println("Falha ao carregar o campeonato. " + erro.getMessage());
         } catch (InterruptedException erro) {
@@ -31,18 +45,17 @@ public class Main {
         }
 
         System.out.println("Total de moedas dos times = " + campeonato.totalDeMoedas());
-        Campeonato.FinalDodgebolt resultado = campeonato.getFinalDodgebolt();
+        FinalDodgebolt resultado = campeonato.getFinalDodgebolt();
         System.out.printf("Dodgebolt | %s %d x %d %s | Campeão: %s%n",
-                resultado.campeao().getNome(), resultado.vitorias(), resultado.vitoriasVice(),
-                resultado.vice().getNome(), resultado.campeao().getNome());
+                resultado.getCampeao().getNome(), resultado.getVitorias(), resultado.getVitoriasVice(),
+                resultado.getVice().getNome(), resultado.getCampeao().getNome());
     }
 
-    private static void consultarRodadas(Campeonato campeonato) {
+    private static void consultarRodadas(Campeonato campeonato, Scanner entrada) {
         List<Rodada> rodadas = campeonato.getRodadas();
-        Scanner entrada = new Scanner(System.in);
         System.out.println("\nEscolha um minigame para ver as duas classificações.");
         for (Rodada rodada : rodadas) {
-            System.out.println(rodada.numero() + " - " + rodada.nomeJogo());
+            System.out.println(rodada.getNumero() + " - " + rodada.getJogo().getNome());
         }
         System.out.println("I - Ranking individual");
         System.out.println("0 - Sair");
@@ -55,10 +68,10 @@ public class Main {
             try {
                 String opcao = entrada.nextLine().strip();
                 if (opcao.equalsIgnoreCase("I")) {
-                    int lugar = 1;
-                    for (Campeonato.ResultadoIndividual resultado : campeonato.rankingIndividual()) {
-                        System.out.printf("%2d. %-18s %-8s %d moedas%n", lugar++, resultado.apelido(),
-                                resultado.time(), resultado.moedas());
+                    for (Jogador jogador : campeonato.rankingIndividual()) {
+                        String time = campeonato.timeDoJogador(jogador).getNome();
+                        System.out.printf("%2d. %-18s %-8s %d moedas%n", jogador.getRanking(),
+                                jogador.getNome(), time, jogador.getMoedas());
                     }
                     continue;
                 }
@@ -78,13 +91,16 @@ public class Main {
     }
 
     private static void exibirRodada(Rodada rodada) {
-        System.out.println("\n" + rodada.nomeJogo() + " | Multiplicador " + rodada.multiplicador() + "x");
+        System.out.println("\nRodada " + rodada.getNumero() + " | Multiplicador " + rodada.getMultiplicador() + "x");
+        System.out.println(rodada.getJogo().getResumo());
         System.out.printf("%-26s | %s%n", "Minigame", "Acumulado após a rodada");
-        for (int i = 0; i < rodada.rankingDoJogo().size(); i++) {
-            Rodada.Posicao jogo = rodada.rankingDoJogo().get(i);
-            Rodada.Posicao geral = rodada.rankingAcumulado().get(i);
+        List<Posicao> placar = rodada.getRankingDoJogo();
+        List<Posicao> acumulado = rodada.getRankingAcumulado();
+        for (int i = 0; i < placar.size(); i++) {
+            Posicao jogo = placar.get(i);
+            Posicao geral = acumulado.get(i);
             System.out.printf("%2d. %-8s %6d moedas | %2d. %-8s %6d moedas%n",
-                    jogo.lugar(), jogo.time(), jogo.moedas(), geral.lugar(), geral.time(), geral.moedas());
+                    jogo.getLugar(), jogo.getTime(), jogo.getMoedas(), geral.getLugar(), geral.getTime(), geral.getMoedas());
         }
     }
 }
