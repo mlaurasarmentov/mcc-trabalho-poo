@@ -1,23 +1,146 @@
 [
   {
-    "nome": "Parkour Warrior",
-    "regras": "Complete o percurso de parkour passando pelos checkpoints. Quem chega mais longe no tempo limite ganha mais moedas.",
-    "mapa": "parkour-warrior.png",
-    "recordista": "A definir",
-    "melhorPontuacao": 0
+    "nome": "Ace Race",
+    "regras": "Corrida em um percurso de obstáculos com várias voltas. Os jogadores ganham moedas a cada checkpoint e pela colocação na chegada.",
+    "mapa": "ace-race.png",
+    "recordista": "Sem recorde",
+    "melhorPontuacao": 0,
+    "tipoDoRecorde": ""
   },
   {
     "nome": "Battle Box",
-    "regras": "Times se enfrentam em arenas pequenas. Vence a rodada o time que eliminar o adversário ou dominar o centro da arena.",
+    "regras": "Times se enfrentam em rodadas numa arena pequena. Vence a rodada quem eliminar o time adversário ou preencher o centro da arena com lã da sua cor.",
     "mapa": "battle-box.png",
-    "recordista": "A definir",
-    "melhorPontuacao": 0
+    "recordista": "Sapnap",
+    "melhorPontuacao": 193,
+    "tipoDoRecorde": "Mais eliminações"
+  },
+  {
+    "nome": "Bingo but Fast",
+    "regras": "Cada time recebe uma cartela de itens e precisa coletá-los num mundo de sobrevivência. Quanto mais rápido completar uma linha ou a cartela, mais moedas.",
+    "mapa": "bingo-but-fast.png",
+    "recordista": "Quig",
+    "melhorPontuacao": 39,
+    "tipoDoRecorde": "Mais conclusões"
+  },
+  {
+    "nome": "Build Mart",
+    "regras": "Os times precisam recriar construções usando blocos comprados ou coletados no mercado. Cada construção concluída vale moedas.",
+    "mapa": "build-mart.png",
+    "recordista": "Smajor1995",
+    "melhorPontuacao": 147,
+    "tipoDoRecorde": "Mais construções concluídas"
+  },
+  {
+    "nome": "Dodgebolt",
+    "regras": "Final do evento, disputada pelos dois times com mais moedas. Os jogadores usam arco e flecha para eliminar os adversários. O time que vencer mais rodadas ganha o evento.",
+    "mapa": "dodgebolt.png",
+    "recordista": "Dream",
+    "melhorPontuacao": 38,
+    "tipoDoRecorde": "Mais flechadas acertadas"
+  },
+  {
+    "nome": "Grid Runners",
+    "regras": "Os times percorrem uma grade de salas, cada uma com um desafio diferente. Cada sala concluída dá moedas.",
+    "mapa": "grid-runners.png",
+    "recordista": "Sem recorde",
+    "melhorPontuacao": 0,
+    "tipoDoRecorde": ""
+  },
+  {
+    "nome": "Hole in the Wall",
+    "regras": "Paredes atravessam a plataforma e os jogadores precisam passar pelos buracos para não cair. Quem sobreviver mais tempo ganha mais moedas.",
+    "mapa": "hole-in-the-wall.png",
+    "recordista": "PeteZahHutt",
+    "melhorPontuacao": 17,
+    "tipoDoRecorde": "Mais vitórias"
+  },
+  {
+    "nome": "Lockout Bingo",
+    "regras": "Bingo entre times em que cada item da cartela só pode ser conquistado pelo primeiro time que o coletar.",
+    "mapa": "lockout-bingo.png",
+    "recordista": "Sem recorde",
+    "melhorPontuacao": 0,
+    "tipoDoRecorde": ""
+  },
+  {
+    "nome": "Meltdown",
+    "regras": "Os times avançam por salas de um mapa que vai sendo destruído atrás deles. Quem fica para trás é eliminado.",
+    "mapa": "meltdown.png",
+    "recordista": "Sem recorde",
+    "melhorPontuacao": 0,
+    "tipoDoRecorde": ""
+  },
+  {
+    "nome": "Parkour Tag",
+    "regras": "Em cada rodada, um caçador de um time tenta pegar os corredores do outro time num mapa de parkour antes de o tempo acabar.",
+    "mapa": "parkour-tag.png",
+    "recordista": "PeteZahHutt",
+    "melhorPontuacao": 103,
+    "tipoDoRecorde": "Mais jogadores pegos"
+  },
+  {
+    "nome": "Parkour Warrior",
+    "regras": "Percurso de parkour dividido em fases com checkpoints. Quanto mais longe o jogador chegar no tempo limite, mais moedas ganha.",
+    "mapa": "parkour-warrior.png",
+    "recordista": "Sem recorde",
+    "melhorPontuacao": 0,
+    "tipoDoRecorde": ""
+  },
+  {
+    "nome": "Railroad Rush",
+    "regras": "Corrida em que os jogadores constroem trilhos e andam de carrinho de mina até a chegada.",
+    "mapa": "railroad-rush.png",
+    "recordista": "Sem recorde",
+    "melhorPontuacao": 0,
+    "tipoDoRecorde": ""
+  },
+  {
+    "nome": "Rocket Spleef Rush",
+    "regras": "Os jogadores usam lança-foguetes para destruir o chão embaixo dos adversários. O último a ficar em pé vence.",
+    "mapa": "rocket-spleef-rush.png",
+    "recordista": "Antfrost",
+    "melhorPontuacao": 10,
+    "tipoDoRecorde": "Mais eliminações"
+  },
+  {
+    "nome": "Sands of Time",
+    "regras": "Os times entram numa tumba para coletar moedas e precisam sair antes de a areia do tempo acabar, ou perdem o que coletaram.",
+    "mapa": "sands-of-time.png",
+    "recordista": "Sem recorde",
+    "melhorPontuacao": 0,
+    "tipoDoRecorde": ""
+  },
+  {
+    "nome": "Skyblockle",
+    "regras": "Cada time começa numa ilha no céu e precisa construir pontes e lutar contra os outros times. O último time vivo vence.",
+    "mapa": "skyblockle.png",
+    "recordista": "Technoblade",
+    "melhorPontuacao": 27,
+    "tipoDoRecorde": "Mais eliminações"
   },
   {
     "nome": "Sky Battle",
-    "regras": "Todos começam em ilhas no céu. Colete recursos, sobreviva à borda que se fecha e elimine os outros jogadores.",
+    "regras": "Todos começam em ilhas no céu. É preciso coletar recursos, fugir da borda que se fecha e eliminar os outros jogadores.",
     "mapa": "sky-battle.png",
-    "recordista": "A definir",
-    "melhorPontuacao": 0
+    "recordista": "Sapnap",
+    "melhorPontuacao": 92,
+    "tipoDoRecorde": "Mais eliminações"
+  },
+  {
+    "nome": "Survival Games",
+    "regras": "Os jogadores lootam baús num mapa grande e lutam entre si. O último time sobrevivente vence.",
+    "mapa": "survival-games.png",
+    "recordista": "Sapnap",
+    "melhorPontuacao": 36,
+    "tipoDoRecorde": "Mais eliminações"
+  },
+  {
+    "nome": "TGTTOSAWAF",
+    "regras": "To Get To The Other Side: os jogadores atravessam mapas cheios de obstáculos. Quem chega antes ao outro lado ganha mais moedas.",
+    "mapa": "tgttosawaf.png",
+    "recordista": "CaptainSparklez",
+    "melhorPontuacao": 114,
+    "tipoDoRecorde": "Mais conclusões"
   }
 ]

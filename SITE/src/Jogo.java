@@ -3,14 +3,16 @@ public class Jogo {
     private String regras;
     private String mapa;           
     private String recordista;      
-    private int melhorPontuacao;    
+    private int melhorPontuacao;
+    private String tipoDoRecorde;
 
-    public Jogo(String nome, String regras, String mapa, String recordista, int melhorPontuacao) {
+    public Jogo(String nome, String regras, String mapa, String recordista, int melhorPontuacao, String tipoDoRecorde) {
         this.nome = nome;
         this.regras = regras;
         this.mapa = mapa;
         this.recordista = recordista;
-        setMelhorPontuacao(melhorPontuacao); 
+        setMelhorPontuacao(melhorPontuacao);
+        this.tipoDoRecorde = tipoDoRecorde;
     }
 
     public String getNome() {
@@ -51,7 +53,14 @@ public class Jogo {
         this.melhorPontuacao = melhorPontuacao;
     }
 
-    
+    public String getTipoDoRecorde() {
+        return tipoDoRecorde;
+    }
+    public void setTipoDoRecorde(String tipoDoRecorde) {
+        this.tipoDoRecorde = tipoDoRecorde;
+    }
+
+
     public boolean registrarRun(String jogador, int pontuacao) {
         if (pontuacao > melhorPontuacao) {
             setMelhorPontuacao(pontuacao);
@@ -62,8 +71,15 @@ public class Jogo {
     }
 
     public String getResumo() {
-        return "Jogo: " + getNome() + " | Mapa: " + getMapa() +
-               " | Melhor run: " + getRecordista() + " (" + getMelhorPontuacao() + " pontos)\n" +
+        String recorde;
+        if (getTipoDoRecorde() == null || getTipoDoRecorde().isEmpty()) {
+            recorde = "Sem recorde";
+        } else {
+            recorde = getTipoDoRecorde() + ": " + getRecordista() + " (" + getMelhorPontuacao() + ")";
+        }
+
+        return "Jogo: " + getNome() + " | Mapa: " + getMapa() + "\n" +
+               "Recorde: " + recorde + "\n" +
                "Regras: " + getRegras() + "\n";
     }
 }
