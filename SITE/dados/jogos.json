@@ -41,7 +41,7 @@
   },
   {
     "nome": "Grid Runners",
-    "regras": "Os times percorrem uma grade de salas, cada uma com um desafio diferente. Cada sala concluída dá moedas.",
+    "regras": "Cada time corre na sua própria pista, com 8 salas de desafio que testam comunicação, habilidade e velocidade, e termina com um sprint até a chegada. Quanto mais rápido o time completa cada sala e o percurso inteiro, mais moedas ganha.",
     "mapa": "grid-runners.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -65,7 +65,7 @@
   },
   {
     "nome": "Meltdown",
-    "regras": "Os times avançam por salas de um mapa que vai sendo destruído atrás deles. Quem fica para trás é eliminado.",
+    "regras": "Battle royale de 3 rodadas num laboratório que vai derretendo sala por sala, empurrando os times para o centro. Os jogadores quebram caixas de moedas e congelam adversários com arco; colegas congelados podem ser descongelados com aquecedores. O time inteiro congelado é eliminado.",
     "mapa": "meltdown.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -89,7 +89,7 @@
   },
   {
     "nome": "Railroad Rush",
-    "regras": "Corrida em que os jogadores constroem trilhos e andam de carrinho de mina até a chegada.",
+    "regras": "Jogo de quebra-cabeça em equipe: cada time constrói o trilho mais longo possível antes de o tempo acabar. O ouro coletado paga os trilhos e equipamentos, e carrinhos com TNT explodem as portas dos checkpoints para o time avançar.",
     "mapa": "railroad-rush.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
