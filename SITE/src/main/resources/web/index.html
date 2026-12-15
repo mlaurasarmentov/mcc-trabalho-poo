@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCC Live</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="logo"><img src="img/logo.png" alt="MCC" onerror="this.replaceWith('MCC')"></div>
+    <nav>
+      <a href="#">LIVE ↝</a>
+      <a href="#">EVENT ↝</a>
+      <a href="#">ISLAND ↝</a>
+      <a href="#">STORE ↝</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <div class="barra">
+      <div class="jogos" id="jogos"></div>
+      <div class="abas" id="abas">
+        <button class="aba" id="abaEvento" data-aba="evento" aria-pressed="false">MCC AZ ▾</button>
+        <button class="aba" data-aba="previsoes" aria-pressed="false">Game Predictions</button>
+      </div>
+    </div>
+
+    <div class="grade">
+      <section class="card ranking" id="ranking"></section>
+
+      <section class="coluna">
+        <div class="card jogo-atual">
+          <div class="jogo-titulo">
+            <img class="jogo-icone" id="jogoIcone" src="img/jogo-db.png" alt="">
+            <div><strong id="jogoRotulo">Final Game</strong><small id="jogoNome">&nbsp;</small></div>
+          </div>
+          <div class="jogo-times" id="jogoTimes"></div>
+          <div class="jogo-banner" id="jogoBanner"><span id="bannerTexto">Dodgebolt</span><img id="bannerImg" src="img/banner.png" alt="Dodgebolt"></div>
+          <p class="jogo-info" id="jogoInfo" hidden></p>
+        </div>
+
+        <div class="card destaque" id="destaque">
+          <div class="destaque-topo" id="dTopo">
+            <span class="avatar" id="dAvatar"></span>
+            <div><strong id="dNome">Select a player or team</strong><small id="dPronomes" hidden></small></div>
+          </div>
+          <div class="destaque-corpo">
+            <p class="destaque-nacionalidade" id="dNacionalidade" hidden></p>
+            <p class="destaque-descricao" id="dDescricao" hidden></p>
+            <p>Individual coin count:</p>
+            <p class="destaque-moedas"><span id="dPos">–</span>. <span class="moeda"></span> <b id="dMoedas">0</b></p>
+            <div class="redes">
+              <img class="escuro" src="img/twitch.png" alt="Twitch">
+              <img src="img/youtube.png" alt="YouTube">
+              <img class="escuro" src="img/x.png" alt="X">
+            </div>
+            <small id="dTime">&nbsp;</small>
+          </div>
+        </div>
+
+        <div class="card espectadores">
+          <div class="esp-titulo"><img src="img/espectadores.png" alt=""> Spectators</div>
+          <div class="esp-bolas">
+            <img class="foto" src="img/jogadores/TheNoxcrew.png" alt="TheNoxcrew" title="TheNoxcrew">
+            <img class="foto" src="img/jogadores/TwitchRivals.png" alt="TwitchRivals" title="TwitchRivals">
+          </div>
+        </div>
+      </section>
+
+      <section class="painel" id="painel">
+        <div id="individual">
+          <div class="painel-titulo">Player ranking</div>
+          <ol class="individual-lista" id="listaJogadores"></ol>
+        </div>
+        <div id="previsoes" hidden>
+          <div class="painel-titulo titulo-previsoes"><img src="img/previsoes.png" alt=""> Make your predictions!</div>
+          <p class="palpite-pergunta">Which team will win?</p>
+          <div class="palpite-times" id="palpiteTimes"></div>
+          <p class="palpite-escolha" id="palpiteEscolha" aria-live="polite">No team selected</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <img class="rodape-logo" src="img/noxcrew.png" alt="Noxcrew">
+    <nav>
+      <a href="#">ABOUT</a><a href="#">TERMS OF SERVICE</a>
+      <a href="#">PRIVACY NOTICE</a><a href="#">COOKIE POLICY</a><a href="#">API</a>
+    </nav>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -36,7 +36,7 @@
   {
     "nome": "Feinberg",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Leading Minecraft speedrunner, best known for the All Advancements category.",
     "redesSociais": [
       "https://twitch.tv/feinberg",
@@ -46,7 +46,7 @@
   {
     "nome": "Legundo",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Makes Hardcore Minecraft content and plays on several SMPs.",
     "redesSociais": [
       "https://twitch.tv/legundo",
@@ -56,7 +56,7 @@
   {
     "nome": "ZombieCleo",
     "pronomes": "she/they",
-    "nacionalidade": "",
+    "nacionalidade": "English",
     "descricao": "Member of Hermitcraft and the Life Series, best known for armor stand builds.",
     "redesSociais": [
       "https://twitch.tv/zombiecleo",
@@ -66,7 +66,7 @@
   {
     "nome": "infinitedrift",
     "pronomes": "she/her",
-    "nacionalidade": "",
+    "nacionalidade": "Canadian",
     "descricao": "Makes cozy Minecraft survival series and plays on Misadventures SMP.",
     "redesSociais": [
       "https://www.twitch.tv/infinitedrift",
@@ -76,7 +76,7 @@
   {
     "nome": "4CVIT",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Makes SMP videos and is a member of the Lifesteal SMP.",
     "redesSociais": [
       "https://twitch.tv/4cvit",
@@ -86,7 +86,7 @@
   {
     "nome": "DarkEyebrows",
     "pronomes": "she/her",
-    "nacionalidade": "",
+    "nacionalidade": "Filipino",
     "descricao": "Streams Minecraft and many other games, and plays on several SMPs.",
     "redesSociais": [
       "https://twitch.tv/michela",
@@ -106,7 +106,7 @@
   {
     "nome": "Roscumber",
     "pronomes": "she/her",
-    "nacionalidade": "",
+    "nacionalidade": "British",
     "descricao": "Streams SMP content on Twitch and created The Flight SMP.",
     "redesSociais": [
       "https://twitch.tv/roscumber",
@@ -115,15 +115,15 @@
   },
   {
     "nome": "MinuteTech",
-    "pronomes": "",
-    "nacionalidade": "",
+    "pronomes": "he/him",
+    "nacionalidade": "American",
     "descricao": "Made their debut in MCC AZ.",
     "redesSociais": []
   },
   {
     "nome": "TeanaKitten",
     "pronomes": "she/her",
-    "nacionalidade": "",
+    "nacionalidade": "South Korean-American",
     "descricao": "Makes variety content and played on Dream SMP, QSMP and The Realm SMP.",
     "redesSociais": [
       "https://twitch.tv/tinakitten",
@@ -133,7 +133,7 @@
   {
     "nome": "hannahxxrose",
     "pronomes": "she/her",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Member of the Lifesteal SMP who also makes Hypixel Bed Wars content.",
     "redesSociais": [
       "https://twitch.tv/hannahxxrose",
@@ -153,7 +153,7 @@
   {
     "nome": "GeminiTay",
     "pronomes": "she/her",
-    "nacionalidade": "",
+    "nacionalidade": "Canadian",
     "descricao": "Member of Hermitcraft, Empires SMP and the Life Series.",
     "redesSociais": [
       "https://twitch.tv/geminitay",
@@ -163,7 +163,7 @@
   {
     "nome": "Grian",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "English",
     "descricao": "Popular builder, member of Hermitcraft and creator of the Life Series.",
     "redesSociais": [
       "https://twitch.tv/grian",
@@ -173,7 +173,7 @@
   {
     "nome": "Purpled",
     "pronomes": "",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Makes Minecraft content focused on tournaments and Hypixel Bed Wars.",
     "redesSociais": [
       "https://twitch.tv/purpled",
@@ -183,7 +183,7 @@
   {
     "nome": "impulseSV",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Member of Hermitcraft and the Life Series.",
     "redesSociais": [
       "https://twitch.tv/impulsesv",
@@ -193,7 +193,7 @@
   {
     "nome": "FoolishG",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Makes variety streams on Twitch and plays on The Realm SMP.",
     "redesSociais": [
       "https://twitch.tv/foolish",
@@ -202,8 +202,8 @@
   },
   {
     "nome": "Mogswamp",
-    "pronomes": "any",
-    "nacionalidade": "",
+    "pronomes": "any pronouns",
+    "nacionalidade": "American",
     "descricao": "Makes a superflat survival series and played on Minecraft SOS.",
     "redesSociais": [
       "https://twitch.tv/mogswamp",
@@ -213,7 +213,7 @@
   {
     "nome": "OrionSound",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "English",
     "descricao": "Collaborates with many creators and played on Empires SMP and X-Life.",
     "redesSociais": [
       "https://twitch.tv/theorionsound",
@@ -243,7 +243,7 @@
   {
     "nome": "fruitberries",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "Canadian",
     "descricao": "Makes speedrun, parkour and PvP videos and streams.",
     "redesSociais": [
       "https://twitch.tv/fruitberries",
@@ -272,8 +272,8 @@
   },
   {
     "nome": "ClownPierce",
-    "pronomes": "",
-    "nacionalidade": "",
+    "pronomes": "he/him",
+    "nacionalidade": "Dutch",
     "descricao": "Made their debut in MCC AZ.",
     "redesSociais": []
   },
@@ -290,7 +290,7 @@
   {
     "nome": "Tubbo_",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "English",
     "descricao": "Created the Midoffs speedrunning tournament and played on Dream SMP.",
     "redesSociais": [
       "https://twitch.tv/Tubbo",
@@ -300,7 +300,7 @@
   {
     "nome": "bekyamon",
     "pronomes": "she/her",
-    "nacionalidade": "",
+    "nacionalidade": "Welsh",
     "descricao": "Plays on several SMPs, such as Rats SMP, Bannerfall SMP and The Realm SMP.",
     "redesSociais": [
       "https://twitch.tv/bekyamon",
@@ -310,7 +310,7 @@
   {
     "nome": "Fit",
     "pronomes": "",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Makes video essays and streams about the 2b2t server, and played on QSMP.",
     "redesSociais": [
       "https://twitch.tv/FitMC",
@@ -320,7 +320,7 @@
   {
     "nome": "Ph1LzA",
     "pronomes": "he/him",
-    "nacionalidade": "",
+    "nacionalidade": "English",
     "descricao": "Best known for a Hardcore Minecraft series on Twitch. Played on QSMP and Dream SMP.",
     "redesSociais": [
       "https://twitch.tv/philza",
@@ -340,7 +340,7 @@
   {
     "nome": "jojosolos",
     "pronomes": "she/her",
-    "nacionalidade": "",
+    "nacionalidade": "Venezuelan-American",
     "descricao": "Makes variety content, including Minecraft and Among Us, and plays on the Lifesteal SMP.",
     "redesSociais": [
       "https://twitch.tv/jojosolos",
@@ -360,7 +360,7 @@
   {
     "nome": "ShubbleYT",
     "pronomes": "she/they",
-    "nacionalidade": "",
+    "nacionalidade": "American",
     "descricao": "Makes varied Minecraft and Among Us content and played on Empires SMP.",
     "redesSociais": [
       "https://twitch.tv/shubble",
@@ -369,8 +369,8 @@
   },
   {
     "nome": "aimsey",
-    "pronomes": "any",
-    "nacionalidade": "",
+    "pronomes": "any pronouns (prefers they/them)",
+    "nacionalidade": "Welsh",
     "descricao": "Plays on several SMPs, such as OneTry SMP, Bear SMP and Rats SMP.",
     "redesSociais": [
       "https://twitch.tv/aimsey",
