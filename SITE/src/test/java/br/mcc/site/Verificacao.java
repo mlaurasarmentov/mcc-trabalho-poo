@@ -20,6 +20,7 @@ public class Verificacao {
         verificarResultados(campeonato);
         verificarRodadas(campeonato);
         verificarPerfis(campeonato);
+        verificarPerfisIncompletos(leitor.lerLocal());
         verificarErros(leitor, campeonato);
         System.out.println("Todas as verificações passaram.");
     }
@@ -58,6 +59,25 @@ public class Verificacao {
         Jogador grian = campeonato.buscarJogador("Grian");
         conferir(grian.getPronomes().equals("he/him"), "Pronomes incorretos");
         conferir(grian.getRedesSociais().size() == 2, "Redes sociais incorretas");
+    }
+
+    private static void verificarPerfisIncompletos(Campeonato campeonato) throws IOException {
+        LeitorDePerfis leitor = new LeitorDePerfis();
+        Jogador grian = campeonato.buscarJogador("Grian");
+
+        leitor.carregarPerfis(campeonato);
+        conferir(grian.getRedesSociais().size() == 2, "Rede social repetida aceita");
+
+        leitor.preencherPerfis("[null, {}, {\"nome\": \" \"}]", campeonato);
+        conferir(grian.getPronomes().equals("he/him"), "Perfil sem nome alterou um jogador");
+
+        leitor.preencherPerfis("[{\"nome\": \"Grian\", \"pronomes\": \" \", \"redesSociais\": null}]", campeonato);
+        conferir(grian.getPronomes().isEmpty(), "Pronomes em branco aceitos");
+        conferir(grian.getDescricao().isEmpty(), "Descrição nula aceita");
+
+        leitor.preencherPerfis("[{\"nome\": \"Grian\", \"redesSociais\": [null, \" \"]}]", campeonato);
+        conferir(grian.getRedesSociais().size() == 2, "Rede social vazia aceita");
+        System.out.println("Perfis nulos, vazios e repetidos tratados.");
     }
 
     private static void verificarResultados(Campeonato campeonato) {
