@@ -48,6 +48,9 @@ public class Jogador extends Participante {
     }
 
     public void adicionarRedeSocial(String rede){
+        if (rede == null || rede.isBlank() || redesSociais.contains(rede)) {
+            return;
+        }
         redesSociais.add(rede);
     }
 
