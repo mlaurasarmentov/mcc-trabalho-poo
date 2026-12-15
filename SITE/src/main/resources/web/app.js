@@ -11,7 +11,7 @@ const nomes = ["PrinceZam", "Sapnap", "Fruitberries", "Ph1LzA", "Dream", "George
   "Callahan", "Fundy", "Awesamdude", "Ludwig", "TapL", "Fitmc", "Wilbur", "Technoblade", "Foolish", "Niki", "Tommy", "Jack"];
 const jogadores = times.map((t, ti) => [0, 1, 2, 3].map(pi => ({
   nome: nomes[ti * 4 + pi],
-  pronomes: pi % 2 ? "she / her" : "he / him",
+  pronomes: "",
   moedas: 2600 - (ti * 4 + pi) * 55,
   pos: ti * 4 + pi + 1,
 })));
@@ -47,7 +47,7 @@ function selecionar(bola, p, time) {
   ranking.querySelectorAll(".bolas i.on").forEach(x => x.classList.remove("on"));
   bola.classList.add("on");
   document.getElementById("dNome").textContent = p.nome;
-  document.getElementById("dPronomes").textContent = `(${p.pronomes})`;
+  document.getElementById("dPronomes").textContent = p.pronomes ? `(${p.pronomes})` : "";
   document.getElementById("dPos").textContent = p.pos;
   document.getElementById("dMoedas").textContent = p.moedas;
   document.getElementById("dTime").textContent = time;
