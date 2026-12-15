@@ -70,11 +70,24 @@ function selecionar(jogador) {
       $(id).textContent = valor || "";
       $(id).hidden = !valor;
     });
+  ligarRedes(jogador.redesSociais || []);
   $("dPos").textContent = campeonato.jogadores.indexOf(jogador) + 1;
   $("dMoedas").textContent = jogador.moedas;
   $("dTime").textContent = TIMES[jogador.time];
   $("dAvatar").replaceChildren(fotoJogador(jogador));
   $("dTopo").style.background = CORES[jogador.time];
+}
+
+// Cada ícone abre o link do jogador naquela rede; sem link, o ícone some
+function ligarRedes(links) {
+  document.querySelectorAll(".redes a").forEach(icone => {
+    const sites = icone.dataset.sites.split(" ");
+    const link = links.find(l => sites.some(site =>
+      l.startsWith(`https://${site}/`) || l.startsWith(`https://www.${site}/`)));
+    if (link) icone.href = link;
+    else icone.removeAttribute("href");
+    icone.hidden = !link;
+  });
 }
 
 // Destaca o jogador escolhido nas bolinhas e na lista individual
