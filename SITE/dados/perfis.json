@@ -1,242 +1,390 @@
-{
-  "CrystalMolly_": {
+[
+  {
+    "nome": "CrystalMolly_",
     "pronomes": "",
     "nacionalidade": "",
-    "descricao": "Played for the Yellow Yaks at MCC AZ and finished 40th of 40 players with 653 coins.",
-    "fonte": ""
+    "descricao": "Made their debut in MCC AZ.",
+    "redesSociais": []
   },
-  "Shadoune777": {
+  {
+    "nome": "Shadoune777",
+    "pronomes": "",
+    "nacionalidade": "French",
+    "descricao": "Makes Minecraft content in Spanish, including Hypixel, speedruns and events.",
+    "redesSociais": [
+      "https://twitch.tv/shadoune666",
+      "https://youtube.com/user/Shadoune666Mc"
+    ]
+  },
+  {
+    "nome": "aldo_geo",
     "pronomes": "",
     "nacionalidade": "",
-    "descricao": "Played for the Yellow Yaks at MCC AZ and finished 12th of 40 players with 1,791 coins, the best score on the team.",
-    "fonte": ""
+    "descricao": "Makes variety streams and IRL content, often with friends.",
+    "redesSociais": [
+      "https://twitch.tv/aldo_geo",
+      "https://youtube.com/@aldo_geo"
+    ]
   },
-  "aldo_geo": {
+  {
+    "nome": "iChurro",
     "pronomes": "",
     "nacionalidade": "",
-    "descricao": "Played for the Yellow Yaks at MCC AZ and finished 37th of 40 players with 788 coins.",
-    "fonte": ""
+    "descricao": "Made their debut in MCC AZ.",
+    "redesSociais": []
   },
-  "iChurro": {
-    "pronomes": "",
-    "nacionalidade": "",
-    "descricao": "Played for the Yellow Yaks at MCC AZ and finished 17th of 40 players with 1,346 coins.",
-    "fonte": ""
-  },
-  "Feinberg": {
+  {
+    "nome": "Feinberg",
     "pronomes": "he/him",
     "nacionalidade": "American",
-    "descricao": "Played for the Aqua Axolotls at MCC AZ and finished 2nd of 40 players with 2,547 coins, the best score on the team.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Leading Minecraft speedrunner, best known for the All Advancements category.",
+    "redesSociais": [
+      "https://twitch.tv/feinberg",
+      "https://youtube.com/c/FeinbergMC"
+    ]
   },
-  "Legundo": {
+  {
+    "nome": "Legundo",
     "pronomes": "he/him",
     "nacionalidade": "American",
-    "descricao": "Played for the Aqua Axolotls at MCC AZ and finished 15th of 40 players with 1,568 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes Hardcore Minecraft content and plays on several SMPs.",
+    "redesSociais": [
+      "https://twitch.tv/legundo",
+      "https://youtube.com/c/Legundo"
+    ]
   },
-  "ZombieCleo": {
+  {
+    "nome": "ZombieCleo",
     "pronomes": "she/they",
     "nacionalidade": "English",
-    "descricao": "Played for the Aqua Axolotls at MCC AZ and finished 38th of 40 players with 742 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Member of Hermitcraft and the Life Series, best known for armor stand builds.",
+    "redesSociais": [
+      "https://twitch.tv/zombiecleo",
+      "https://youtube.com/user/ZombieCleo"
+    ]
   },
-  "infinitedrift": {
+  {
+    "nome": "infinitedrift",
     "pronomes": "she/her",
     "nacionalidade": "Canadian",
-    "descricao": "Played for the Aqua Axolotls at MCC AZ and finished 33rd of 40 players with 899 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes cozy Minecraft survival series and plays on Misadventures SMP.",
+    "redesSociais": [
+      "https://www.twitch.tv/infinitedrift",
+      "https://www.youtube.com/c/InfiniteDrift"
+    ]
   },
-  "4CVIT": {
+  {
+    "nome": "4CVIT",
     "pronomes": "he/him",
     "nacionalidade": "American",
-    "descricao": "Played for the Lime Llamas at MCC AZ and finished 13th of 40 players with 1,744 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes SMP videos and is a member of the Lifesteal SMP.",
+    "redesSociais": [
+      "https://twitch.tv/4cvit",
+      "https://youtube.com/c/4CVIT"
+    ]
   },
-  "DarkEyebrows": {
+  {
+    "nome": "DarkEyebrows",
     "pronomes": "she/her",
     "nacionalidade": "Filipino",
-    "descricao": "Played for the Lime Llamas at MCC AZ and finished 30th of 40 players with 1,002 coins.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Streams Minecraft and many other games, and plays on several SMPs.",
+    "redesSociais": [
+      "https://twitch.tv/michela",
+      "https://youtube.com/@darkeyebrows"
+    ]
   },
-  "Nominalgravy": {
+  {
+    "nome": "Nominalgravy",
     "pronomes": "he/him",
     "nacionalidade": "",
-    "descricao": "Played for the Lime Llamas at MCC AZ and finished 10th of 40 players with 1,963 coins, the best score on the team.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Makes varied Minecraft content and played on Bannerfall SMP.",
+    "redesSociais": [
+      "https://twitch.tv/nominalgravy",
+      "https://youtube.com/@Nominalgravy"
+    ]
   },
-  "Roscumber": {
+  {
+    "nome": "Roscumber",
     "pronomes": "she/her",
     "nacionalidade": "British",
-    "descricao": "Played for the Lime Llamas at MCC AZ and finished 28th of 40 players with 1,082 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Streams SMP content on Twitch and created The Flight SMP.",
+    "redesSociais": [
+      "https://twitch.tv/roscumber",
+      "https://youtube.com/c/Roscumber"
+    ]
   },
-  "MinuteTech": {
+  {
+    "nome": "MinuteTech",
     "pronomes": "he/him",
     "nacionalidade": "American",
-    "descricao": "Played for the Orange Ocelots at MCC AZ and finished 7th of 40 players with 2,224 coins.",
-    "fonte": "Wikitubia"
+    "descricao": "Made their debut in MCC AZ.",
+    "redesSociais": []
   },
-  "TeanaKitten": {
+  {
+    "nome": "TeanaKitten",
     "pronomes": "she/her",
     "nacionalidade": "South Korean-American",
-    "descricao": "Played for the Orange Ocelots at MCC AZ and finished 24th of 40 players with 1,137 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes variety content and played on Dream SMP, QSMP and The Realm SMP.",
+    "redesSociais": [
+      "https://twitch.tv/tinakitten",
+      "https://youtube.com/channel/UC6gED92IrqY4S94rCC0Z3SQ"
+    ]
   },
-  "hannahxxrose": {
+  {
+    "nome": "hannahxxrose",
     "pronomes": "she/her",
     "nacionalidade": "American",
-    "descricao": "Played for the Orange Ocelots at MCC AZ and finished 4th of 40 players with 2,280 coins, the best score on the team.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Member of the Lifesteal SMP who also makes Hypixel Bed Wars content.",
+    "redesSociais": [
+      "https://twitch.tv/hannahxxrose",
+      "https://youtube.com/c/Hannahxxrose"
+    ]
   },
-  "ish13c": {
+  {
+    "nome": "ish13c",
     "pronomes": "he/him",
     "nacionalidade": "",
-    "descricao": "Played for the Orange Ocelots at MCC AZ and finished 6th of 40 players with 2,253 coins.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Makes Minecraft civilization videos with large groups of players.",
+    "redesSociais": [
+      "https://twitch.tv/ish",
+      "https://youtube.com/@ish"
+    ]
   },
-  "GeminiTay": {
+  {
+    "nome": "GeminiTay",
     "pronomes": "she/her",
     "nacionalidade": "Canadian",
-    "descricao": "Played for the Purple Pandas at MCC AZ and finished 27th of 40 players with 1,096 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Member of Hermitcraft, Empires SMP and the Life Series.",
+    "redesSociais": [
+      "https://twitch.tv/geminitay",
+      "https://youtube.com/channel/UCUBsjvdHcwZd3ztdY1Zadcw"
+    ]
   },
-  "Grian": {
+  {
+    "nome": "Grian",
     "pronomes": "he/him",
     "nacionalidade": "English",
-    "descricao": "Played for the Purple Pandas at MCC AZ and finished 16th of 40 players with 1,381 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Popular builder, member of Hermitcraft and creator of the Life Series.",
+    "redesSociais": [
+      "https://twitch.tv/grian",
+      "https://youtube.com/user/Xelqua"
+    ]
   },
-  "Purpled": {
+  {
+    "nome": "Purpled",
     "pronomes": "",
     "nacionalidade": "American",
-    "descricao": "Played for the Purple Pandas at MCC AZ and finished 1st of 40 players with 3,023 coins, the best score on the team.",
-    "fonte": "Wikitubia"
+    "descricao": "Makes Minecraft content focused on tournaments and Hypixel Bed Wars.",
+    "redesSociais": [
+      "https://twitch.tv/purpled",
+      "https://youtube.com/c/PurpledMC"
+    ]
   },
-  "impulseSV": {
+  {
+    "nome": "impulseSV",
     "pronomes": "he/him",
     "nacionalidade": "American",
-    "descricao": "Played for the Purple Pandas at MCC AZ and finished 20th of 40 players with 1,233 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Member of Hermitcraft and the Life Series.",
+    "redesSociais": [
+      "https://twitch.tv/impulsesv",
+      "https://youtube.com/c/impulsesv"
+    ]
   },
-  "FoolishG": {
+  {
+    "nome": "FoolishG",
     "pronomes": "he/him",
     "nacionalidade": "American",
-    "descricao": "Played for the Red Rabbits at MCC AZ and finished 29th of 40 players with 1,051 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes variety streams on Twitch and plays on The Realm SMP.",
+    "redesSociais": [
+      "https://twitch.tv/foolish",
+      "https://youtube.com/c/FoolishGamers"
+    ]
   },
-  "Mogswamp": {
+  {
+    "nome": "Mogswamp",
     "pronomes": "any pronouns",
     "nacionalidade": "American",
-    "descricao": "Played for the Red Rabbits at MCC AZ and finished 39th of 40 players with 679 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes a superflat survival series and played on Minecraft SOS.",
+    "redesSociais": [
+      "https://twitch.tv/mogswamp",
+      "https://youtube.com/@Mogswamp"
+    ]
   },
-  "OrionSound": {
+  {
+    "nome": "OrionSound",
     "pronomes": "he/him",
     "nacionalidade": "English",
-    "descricao": "Played for the Red Rabbits at MCC AZ and finished 31st of 40 players with 965 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Collaborates with many creators and played on Empires SMP and X-Life.",
+    "redesSociais": [
+      "https://twitch.tv/theorionsound",
+      "https://youtube.com/TheOrionSound"
+    ]
   },
-  "PeteZahHutt": {
+  {
+    "nome": "PeteZahHutt",
     "pronomes": "he/him",
     "nacionalidade": "",
-    "descricao": "Played for the Red Rabbits at MCC AZ and finished 3rd of 40 players with 2,430 coins, the best score on the team.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Makes varied Minecraft content, including the How To Minecraft series and speedruns.",
+    "redesSociais": [
+      "https://www.twitch.tv/PeteZahHutt",
+      "https://www.youtube.com/user/PeteZahHutt"
+    ]
   },
-  "Cambam010": {
+  {
+    "nome": "Cambam010",
     "pronomes": "he/him",
     "nacionalidade": "",
-    "descricao": "Played for the Blue Bats at MCC AZ and finished 14th of 40 players with 1,639 coins.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Makes Minecraft content and plays on Misadventures SMP and Bannerfall SMP.",
+    "redesSociais": [
+      "https://twitch.tv/Cambam",
+      "https://youtube.com/@Cambam010"
+    ]
   },
-  "fruitberries": {
+  {
+    "nome": "fruitberries",
     "pronomes": "he/him",
     "nacionalidade": "Canadian",
-    "descricao": "Played for the Blue Bats at MCC AZ and finished 8th of 40 players with 2,159 coins, the best score on the team.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes speedrun, parkour and PvP videos and streams.",
+    "redesSociais": [
+      "https://twitch.tv/fruitberries",
+      "https://youtube.com/user/theflyingbowser4990"
+    ]
   },
-  "heyGraecie": {
+  {
+    "nome": "heyGraecie",
     "pronomes": "she/they",
     "nacionalidade": "",
-    "descricao": "Played for the Blue Bats at MCC AZ and finished 21st of 40 players with 1,227 coins.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Plays on several SMPs, such as Bear SMP, Pirates SMP and Bannerfall SMP.",
+    "redesSociais": [
+      "https://twitch.tv/graecie",
+      "https://youtube.com/@graecie"
+    ]
   },
-  "millkberry": {
+  {
+    "nome": "millkberry",
     "pronomes": "she/her",
     "nacionalidade": "",
-    "descricao": "Played for the Blue Bats at MCC AZ and finished 36th of 40 players with 820 coins.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Makes variety content and plays on The Flight SMP.",
+    "redesSociais": [
+      "https://twitch.tv/millkberry",
+      "https://youtube.com/channel/UCGD0-R4uLf-Krvi2gzNJl8Q"
+    ]
   },
-  "ClownPierce": {
+  {
+    "nome": "ClownPierce",
     "pronomes": "he/him",
     "nacionalidade": "Dutch",
-    "descricao": "Played for the Cyan Coyotes at MCC AZ and finished 22nd of 40 players with 1,177 coins.",
-    "fonte": "Wikitubia"
+    "descricao": "Made their debut in MCC AZ.",
+    "redesSociais": []
   },
-  "Smajor1995": {
+  {
+    "nome": "Smajor1995",
     "pronomes": "he/him",
     "nacionalidade": "",
-    "descricao": "Played for the Cyan Coyotes at MCC AZ and finished 18th of 40 players with 1,340 coins, the best score on the team.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Helps organise MCC and puts the teams together. Also plays on Empires SMP and the Life Series.",
+    "redesSociais": [
+      "https://twitch.tv/smajor",
+      "https://youtube.com/channel/UCxucf8O8itcmkqu3d7yUavg"
+    ]
   },
-  "Tubbo_": {
+  {
+    "nome": "Tubbo_",
     "pronomes": "he/him",
     "nacionalidade": "English",
-    "descricao": "Played for the Cyan Coyotes at MCC AZ and finished 26th of 40 players with 1,102 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Created the Midoffs speedrunning tournament and played on Dream SMP.",
+    "redesSociais": [
+      "https://twitch.tv/Tubbo",
+      "https://youtube.com/c/Tubbo"
+    ]
   },
-  "bekyamon": {
+  {
+    "nome": "bekyamon",
     "pronomes": "she/her",
     "nacionalidade": "Welsh",
-    "descricao": "Played for the Cyan Coyotes at MCC AZ and finished 23rd of 40 players with 1,149 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Plays on several SMPs, such as Rats SMP, Bannerfall SMP and The Realm SMP.",
+    "redesSociais": [
+      "https://twitch.tv/bekyamon",
+      "https://youtube.com/c/bekyamon"
+    ]
   },
-  "Fit": {
+  {
+    "nome": "Fit",
     "pronomes": "",
     "nacionalidade": "American",
-    "descricao": "Played for the Green Geckos at MCC AZ and finished 19th of 40 players with 1,243 coins.",
-    "fonte": "Wikitubia"
+    "descricao": "Makes video essays and streams about the 2b2t server, and played on QSMP.",
+    "redesSociais": [
+      "https://twitch.tv/FitMC",
+      "https://youtube.com/fitmc"
+    ]
   },
-  "Ph1LzA": {
+  {
+    "nome": "Ph1LzA",
     "pronomes": "he/him",
     "nacionalidade": "English",
-    "descricao": "Played for the Green Geckos at MCC AZ and finished 11th of 40 players with 1,926 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Best known for a Hardcore Minecraft series on Twitch. Played on QSMP and Dream SMP.",
+    "redesSociais": [
+      "https://twitch.tv/philza",
+      "https://youtube.com/channel/UCvsdQrg8SkOvS2WiVXA5S4A"
+    ]
   },
-  "Pyroscythe": {
+  {
+    "nome": "Pyroscythe",
     "pronomes": "he/they",
     "nacionalidade": "",
-    "descricao": "Played for the Green Geckos at MCC AZ and finished 9th of 40 players with 2,024 coins.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Makes Hardcore Minecraft content and played on Kaboodle SMP.",
+    "redesSociais": [
+      "https://twitch.tv/Pyroscythe",
+      "https://youtube.com/channel/UCintqcph_kd35VKzVEMVhrg"
+    ]
   },
-  "jojosolos": {
+  {
+    "nome": "jojosolos",
     "pronomes": "she/her",
     "nacionalidade": "Venezuelan-American",
-    "descricao": "Played for the Green Geckos at MCC AZ and finished 5th of 40 players with 2,262 coins, the best score on the team.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes variety content, including Minecraft and Among Us, and plays on the Lifesteal SMP.",
+    "redesSociais": [
+      "https://twitch.tv/jojosolos",
+      "https://youtube.com/@jojosolos"
+    ]
   },
-  "Eskay22": {
+  {
+    "nome": "Eskay22",
     "pronomes": "she/her",
     "nacionalidade": "",
-    "descricao": "Played for the Pink Parrots at MCC AZ and finished 25th of 40 players with 1,124 coins, the best score on the team.",
-    "fonte": "MC Championship Wiki"
+    "descricao": "Makes shooter and fighting game content, such as Overwatch and Marvel Rivals.",
+    "redesSociais": [
+      "https://twitch.tv/eskay",
+      "https://youtube.com/channel/UC_fvjuENJICgWC7bW5tobRA"
+    ]
   },
-  "ShubbleYT": {
+  {
+    "nome": "ShubbleYT",
     "pronomes": "she/they",
     "nacionalidade": "American",
-    "descricao": "Played for the Pink Parrots at MCC AZ and finished 32nd of 40 players with 919 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Makes varied Minecraft and Among Us content and played on Empires SMP.",
+    "redesSociais": [
+      "https://twitch.tv/shubble",
+      "https://youtube.com/shubble"
+    ]
   },
-  "aimsey": {
+  {
+    "nome": "aimsey",
     "pronomes": "any pronouns (prefers they/them)",
     "nacionalidade": "Welsh",
-    "descricao": "Played for the Pink Parrots at MCC AZ and finished 35th of 40 players with 868 coins.",
-    "fonte": "MC Championship Wiki, Wikitubia"
+    "descricao": "Plays on several SMPs, such as OneTry SMP, Bear SMP and Rats SMP.",
+    "redesSociais": [
+      "https://twitch.tv/aimsey",
+      "https://youtube.com/c/aimsey"
+    ]
   },
-  "fWhip": {
+  {
+    "nome": "fWhip",
     "pronomes": "",
     "nacionalidade": "",
-    "descricao": "Played for the Pink Parrots at MCC AZ and finished 34th of 40 players with 878 coins.",
-    "fonte": ""
+    "descricao": "Makes Minecraft survival series and played on X-Life and Empires SMP.",
+    "redesSociais": [
+      "https://twitch.tv/fwhip",
+      "https://youtube.com/channel/UCwqJYTxm3FAZXeV58EdFcRQ"
+    ]
   }
-}
+]
