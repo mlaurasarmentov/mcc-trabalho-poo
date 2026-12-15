@@ -57,6 +57,7 @@ public class LeitorMcc {
             JsonObject dados = objeto(resposta, "data");
             Campeonato campeonato = new Campeonato("MCC AZ");
             carregarTimes(dados, campeonato);
+            new LeitorDePerfis().carregarPerfis(campeonato);
             carregarRodadas(dados, campeonato);
             carregarFinal(objeto(dados, "dodgeboltData"), campeonato);
             return campeonato;

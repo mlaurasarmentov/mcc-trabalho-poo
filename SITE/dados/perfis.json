@@ -1,0 +1,390 @@
+[
+  {
+    "nome": "CrystalMolly_",
+    "pronomes": "",
+    "nacionalidade": "",
+    "descricao": "Estreou no MCC AZ.",
+    "redesSociais": []
+  },
+  {
+    "nome": "Shadoune777",
+    "pronomes": "",
+    "nacionalidade": "Francesa",
+    "descricao": "Faz conteúdo de Minecraft em espanhol, com Hypixel, speedrun e eventos.",
+    "redesSociais": [
+      "https://twitch.tv/shadoune666",
+      "https://youtube.com/user/Shadoune666Mc"
+    ]
+  },
+  {
+    "nome": "aldo_geo",
+    "pronomes": "",
+    "nacionalidade": "",
+    "descricao": "Faz lives variadas e conteúdo fora dos jogos, muitas vezes com amigos.",
+    "redesSociais": [
+      "https://twitch.tv/aldo_geo",
+      "https://youtube.com/@aldo_geo"
+    ]
+  },
+  {
+    "nome": "iChurro",
+    "pronomes": "",
+    "nacionalidade": "",
+    "descricao": "Estreou no MCC AZ.",
+    "redesSociais": []
+  },
+  {
+    "nome": "Feinberg",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Referência em speedrun de Minecraft, com destaque na categoria de todas as conquistas.",
+    "redesSociais": [
+      "https://twitch.tv/feinberg",
+      "https://youtube.com/c/FeinbergMC"
+    ]
+  },
+  {
+    "nome": "Legundo",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo de Minecraft Hardcore e participa de vários servidores SMP.",
+    "redesSociais": [
+      "https://twitch.tv/legundo",
+      "https://youtube.com/c/Legundo"
+    ]
+  },
+  {
+    "nome": "ZombieCleo",
+    "pronomes": "she/they",
+    "nacionalidade": "",
+    "descricao": "Participa do Hermitcraft e da Life Series. Seu destaque são as construções com suportes de armadura.",
+    "redesSociais": [
+      "https://twitch.tv/zombiecleo",
+      "https://youtube.com/user/ZombieCleo"
+    ]
+  },
+  {
+    "nome": "infinitedrift",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Faz séries de sobrevivência em Minecraft com clima aconchegante e participa do Misadventures SMP.",
+    "redesSociais": [
+      "https://www.twitch.tv/infinitedrift",
+      "https://www.youtube.com/c/InfiniteDrift"
+    ]
+  },
+  {
+    "nome": "4CVIT",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz vídeos sobre servidores SMP e participa do Lifesteal SMP.",
+    "redesSociais": [
+      "https://twitch.tv/4cvit",
+      "https://youtube.com/c/4CVIT"
+    ]
+  },
+  {
+    "nome": "DarkEyebrows",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Faz lives variadas, de Minecraft a outros jogos, e participa de vários servidores SMP.",
+    "redesSociais": [
+      "https://twitch.tv/michela",
+      "https://youtube.com/@darkeyebrows"
+    ]
+  },
+  {
+    "nome": "Nominalgravy",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo variado de Minecraft e participou do Bannerfall SMP.",
+    "redesSociais": [
+      "https://twitch.tv/nominalgravy",
+      "https://youtube.com/@Nominalgravy"
+    ]
+  },
+  {
+    "nome": "Roscumber",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Transmite servidores SMP na Twitch e criou o The Flight SMP.",
+    "redesSociais": [
+      "https://twitch.tv/roscumber",
+      "https://youtube.com/c/Roscumber"
+    ]
+  },
+  {
+    "nome": "MinuteTech",
+    "pronomes": "",
+    "nacionalidade": "",
+    "descricao": "Estreou no MCC AZ.",
+    "redesSociais": []
+  },
+  {
+    "nome": "TeanaKitten",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo variado e participou do Dream SMP, do QSMP e do The Realm SMP.",
+    "redesSociais": [
+      "https://twitch.tv/tinakitten",
+      "https://youtube.com/channel/UC6gED92IrqY4S94rCC0Z3SQ"
+    ]
+  },
+  {
+    "nome": "hannahxxrose",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Participa do Lifesteal SMP e faz conteúdo de Bed Wars no Hypixel.",
+    "redesSociais": [
+      "https://twitch.tv/hannahxxrose",
+      "https://youtube.com/c/Hannahxxrose"
+    ]
+  },
+  {
+    "nome": "ish13c",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz vídeos de civilizações no Minecraft com muitos participantes.",
+    "redesSociais": [
+      "https://twitch.tv/ish",
+      "https://youtube.com/@ish"
+    ]
+  },
+  {
+    "nome": "GeminiTay",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Participa do Hermitcraft, do Empires SMP e da Life Series.",
+    "redesSociais": [
+      "https://twitch.tv/geminitay",
+      "https://youtube.com/channel/UCUBsjvdHcwZd3ztdY1Zadcw"
+    ]
+  },
+  {
+    "nome": "Grian",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Destaque na comunidade de construção, participa do Hermitcraft e criou a Life Series.",
+    "redesSociais": [
+      "https://twitch.tv/grian",
+      "https://youtube.com/user/Xelqua"
+    ]
+  },
+  {
+    "nome": "Purpled",
+    "pronomes": "",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo de Minecraft focado em torneios e em Bed Wars no Hypixel.",
+    "redesSociais": [
+      "https://twitch.tv/purpled",
+      "https://youtube.com/c/PurpledMC"
+    ]
+  },
+  {
+    "nome": "impulseSV",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Participa do Hermitcraft e da Life Series.",
+    "redesSociais": [
+      "https://twitch.tv/impulsesv",
+      "https://youtube.com/c/impulsesv"
+    ]
+  },
+  {
+    "nome": "FoolishG",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz lives variadas na Twitch e participa do The Realm SMP.",
+    "redesSociais": [
+      "https://twitch.tv/foolish",
+      "https://youtube.com/c/FoolishGamers"
+    ]
+  },
+  {
+    "nome": "Mogswamp",
+    "pronomes": "any",
+    "nacionalidade": "",
+    "descricao": "Faz uma série de sobrevivência em mundo superplano e participou do Minecraft SOS.",
+    "redesSociais": [
+      "https://twitch.tv/mogswamp",
+      "https://youtube.com/@Mogswamp"
+    ]
+  },
+  {
+    "nome": "OrionSound",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz vídeos em parceria com outros criadores e participou do Empires SMP e do X-Life.",
+    "redesSociais": [
+      "https://twitch.tv/theorionsound",
+      "https://youtube.com/TheOrionSound"
+    ]
+  },
+  {
+    "nome": "PeteZahHutt",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo variado de Minecraft, com a série How To Minecraft e speedruns.",
+    "redesSociais": [
+      "https://www.twitch.tv/PeteZahHutt",
+      "https://www.youtube.com/user/PeteZahHutt"
+    ]
+  },
+  {
+    "nome": "Cambam010",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo de Minecraft e participa do Misadventures SMP e do Bannerfall SMP.",
+    "redesSociais": [
+      "https://twitch.tv/Cambam",
+      "https://youtube.com/@Cambam010"
+    ]
+  },
+  {
+    "nome": "fruitberries",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Faz vídeos e lives de speedrun, parkour e PvP.",
+    "redesSociais": [
+      "https://twitch.tv/fruitberries",
+      "https://youtube.com/user/theflyingbowser4990"
+    ]
+  },
+  {
+    "nome": "heyGraecie",
+    "pronomes": "she/they",
+    "nacionalidade": "",
+    "descricao": "Participa de vários servidores SMP, como Bear SMP, Pirates SMP e Bannerfall SMP.",
+    "redesSociais": [
+      "https://twitch.tv/graecie",
+      "https://youtube.com/@graecie"
+    ]
+  },
+  {
+    "nome": "millkberry",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo variado e participa do The Flight SMP.",
+    "redesSociais": [
+      "https://twitch.tv/millkberry",
+      "https://youtube.com/channel/UCGD0-R4uLf-Krvi2gzNJl8Q"
+    ]
+  },
+  {
+    "nome": "ClownPierce",
+    "pronomes": "",
+    "nacionalidade": "",
+    "descricao": "Estreou no MCC AZ.",
+    "redesSociais": []
+  },
+  {
+    "nome": "Smajor1995",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Ajuda a organizar o MCC e monta os times. Também participa do Empires SMP e da Life Series.",
+    "redesSociais": [
+      "https://twitch.tv/smajor",
+      "https://youtube.com/channel/UCxucf8O8itcmkqu3d7yUavg"
+    ]
+  },
+  {
+    "nome": "Tubbo_",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Criou o torneio de speedrun Midoffs e participou do Dream SMP.",
+    "redesSociais": [
+      "https://twitch.tv/Tubbo",
+      "https://youtube.com/c/Tubbo"
+    ]
+  },
+  {
+    "nome": "bekyamon",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Participa de vários servidores SMP, como Rats SMP, Bannerfall SMP e The Realm SMP.",
+    "redesSociais": [
+      "https://twitch.tv/bekyamon",
+      "https://youtube.com/c/bekyamon"
+    ]
+  },
+  {
+    "nome": "Fit",
+    "pronomes": "",
+    "nacionalidade": "",
+    "descricao": "Faz vídeos documentais e lives sobre o servidor 2b2t e participou do QSMP.",
+    "redesSociais": [
+      "https://twitch.tv/FitMC",
+      "https://youtube.com/fitmc"
+    ]
+  },
+  {
+    "nome": "Ph1LzA",
+    "pronomes": "he/him",
+    "nacionalidade": "",
+    "descricao": "Destaque pela série de Minecraft Hardcore na Twitch. Participou do QSMP e do Dream SMP.",
+    "redesSociais": [
+      "https://twitch.tv/philza",
+      "https://youtube.com/channel/UCvsdQrg8SkOvS2WiVXA5S4A"
+    ]
+  },
+  {
+    "nome": "Pyroscythe",
+    "pronomes": "he/they",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo de Minecraft Hardcore e participou do Kaboodle SMP.",
+    "redesSociais": [
+      "https://twitch.tv/Pyroscythe",
+      "https://youtube.com/channel/UCintqcph_kd35VKzVEMVhrg"
+    ]
+  },
+  {
+    "nome": "jojosolos",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo variado, com Minecraft e Among Us, e participa do Lifesteal SMP.",
+    "redesSociais": [
+      "https://twitch.tv/jojosolos",
+      "https://youtube.com/@jojosolos"
+    ]
+  },
+  {
+    "nome": "Eskay22",
+    "pronomes": "she/her",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo de jogos de tiro e de luta, como Overwatch e Marvel Rivals.",
+    "redesSociais": [
+      "https://twitch.tv/eskay",
+      "https://youtube.com/channel/UC_fvjuENJICgWC7bW5tobRA"
+    ]
+  },
+  {
+    "nome": "ShubbleYT",
+    "pronomes": "she/they",
+    "nacionalidade": "",
+    "descricao": "Faz conteúdo variado de Minecraft e Among Us e participou do Empires SMP.",
+    "redesSociais": [
+      "https://twitch.tv/shubble",
+      "https://youtube.com/shubble"
+    ]
+  },
+  {
+    "nome": "aimsey",
+    "pronomes": "any",
+    "nacionalidade": "",
+    "descricao": "Participa de vários servidores SMP, como OneTry SMP, Bear SMP e Rats SMP.",
+    "redesSociais": [
+      "https://twitch.tv/aimsey",
+      "https://youtube.com/c/aimsey"
+    ]
+  },
+  {
+    "nome": "fWhip",
+    "pronomes": "",
+    "nacionalidade": "",
+    "descricao": "Faz séries de sobrevivência em Minecraft e participou do X-Life e do Empires SMP.",
+    "redesSociais": [
+      "https://twitch.tv/fwhip",
+      "https://youtube.com/channel/UCwqJYTxm3FAZXeV58EdFcRQ"
+    ]
+  }
+]

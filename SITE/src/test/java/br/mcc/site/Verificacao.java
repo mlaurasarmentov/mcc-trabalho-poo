@@ -19,6 +19,7 @@ public class Verificacao {
         verificarRanking(campeonato);
         verificarResultados(campeonato);
         verificarRodadas(campeonato);
+        verificarPerfis(campeonato);
         verificarErros(leitor, campeonato);
         System.out.println("Todas as verificações passaram.");
     }
@@ -48,6 +49,15 @@ public class Verificacao {
             int atual = ranking.get(i).getMoedas();
             conferir(anterior >= atual, "Ranking fora de ordem");
         }
+    }
+
+    private static void verificarPerfis(Campeonato campeonato) {
+        for (Jogador jogador : campeonato.rankingIndividual()) {
+            conferir(jogador.getDescricao() != null, "Perfil ausente de " + jogador.getNome());
+        }
+        Jogador grian = campeonato.buscarJogador("Grian");
+        conferir(grian.getPronomes().equals("he/him"), "Pronomes incorretos");
+        conferir(grian.getRedesSociais().size() == 2, "Redes sociais incorretas");
     }
 
     private static void verificarResultados(Campeonato campeonato) {
