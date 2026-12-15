@@ -1,7 +1,7 @@
 [
   {
     "nome": "Ace Race",
-    "regras": "Corrida em um percurso de obstáculos com várias voltas. Os jogadores ganham moedas a cada checkpoint e pela colocação na chegada.",
+    "regras": "Contestants must race through a course with various power-ups and obstacles in multiple laps.",
     "mapa": "ace-race.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -9,39 +9,39 @@
   },
   {
     "nome": "Battle Box",
-    "regras": "Times se enfrentam em rodadas numa arena pequena. Vence a rodada quem eliminar o time adversário ou preencher o centro da arena com lã da sua cor.",
+    "regras": "Teams face one another in a multi-round game where they must battle to fill the capture point with concrete blocks of the team's color.",
     "mapa": "battle-box.png",
     "recordista": "Sapnap",
     "melhorPontuacao": 193,
-    "tipoDoRecorde": "Mais eliminações"
+    "tipoDoRecorde": "Most eliminations"
   },
   {
     "nome": "Bingo but Fast",
-    "regras": "Cada time recebe uma cartela de itens e precisa coletá-los num mundo de sobrevivência. Quanto mais rápido completar uma linha ou a cartela, mais moedas.",
+    "regras": "Teams are spawned onto a regular Minecraft world and must gather items or complete challenges from a bingo card.",
     "mapa": "bingo-but-fast.png",
     "recordista": "Quig",
     "melhorPontuacao": 39,
-    "tipoDoRecorde": "Mais conclusões"
+    "tipoDoRecorde": "Most completions"
   },
   {
     "nome": "Build Mart",
-    "regras": "Os times precisam recriar construções usando blocos comprados ou coletados no mercado. Cada construção concluída vale moedas.",
+    "regras": "Teams must work together to recreate structures block by block while obtaining materials inside a custom-made map.",
     "mapa": "build-mart.png",
     "recordista": "Smajor1995",
     "melhorPontuacao": 147,
-    "tipoDoRecorde": "Mais construções concluídas"
+    "tipoDoRecorde": "Most builds completed"
   },
   {
     "nome": "Dodgebolt",
-    "regras": "Final do evento, disputada pelos dois times com mais moedas. Os jogadores usam arco e flecha para eliminar os adversários. O time que vencer mais rodadas ganha o evento.",
+    "regras": "It’s an elimination game where the aim is to remain as the last team standing. Dodgebolt is played as a best of five, and the first team to reach three wins will become the MCC event winners!",
     "mapa": "dodgebolt.png",
     "recordista": "Dream",
     "melhorPontuacao": 38,
-    "tipoDoRecorde": "Mais flechadas acertadas"
+    "tipoDoRecorde": "Most arrows landed"
   },
   {
     "nome": "Grid Runners",
-    "regras": "Cada time corre na sua própria pista, com 8 salas de desafio que testam comunicação, habilidade e velocidade, e termina com um sprint até a chegada. Quanto mais rápido o time completa cada sala e o percurso inteiro, mais moedas ganha.",
+    "regras": "Teams work together to complete rooms with practical puzzles as quickly as possible.",
     "mapa": "grid-runners.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -49,15 +49,15 @@
   },
   {
     "nome": "Hole in the Wall",
-    "regras": "Paredes atravessam a plataforma e os jogadores precisam passar pelos buracos para não cair. Quem sobreviver mais tempo ganha mais moedas.",
+    "regras": "Contestants must avoid being hit off a platform by bouncy walls.",
     "mapa": "hole-in-the-wall.png",
     "recordista": "PeteZahHutt",
     "melhorPontuacao": 17,
-    "tipoDoRecorde": "Mais vitórias"
+    "tipoDoRecorde": "Most wins"
   },
   {
     "nome": "Lockout Bingo",
-    "regras": "Bingo entre times em que cada item da cartela só pode ser conquistado pelo primeiro time que o coletar.",
+    "regras": "A team bingo where each item on the card can only be claimed by the first team that collects it.",
     "mapa": "lockout-bingo.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -65,7 +65,7 @@
   },
   {
     "nome": "Meltdown",
-    "regras": "Battle royale de 3 rodadas num laboratório que vai derretendo sala por sala, empurrando os times para o centro. Os jogadores quebram caixas de moedas e congelam adversários com arco; colegas congelados podem ser descongelados com aquecedores. O time inteiro congelado é eliminado.",
+    "regras": "A battle royale game where teams fight using bows that freezes enemies in place, while collecting coins from crates scattered across the map.",
     "mapa": "meltdown.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -73,15 +73,15 @@
   },
   {
     "nome": "Parkour Tag",
-    "regras": "Em cada rodada, um caçador de um time tenta pegar os corredores do outro time num mapa de parkour antes de o tempo acabar.",
+    "regras": "Teams face one another in a multi-round game of tag, where a member of each team is selected tagger, while the remaining team members must evade the opposing team's tagger for a set amount of time.",
     "mapa": "parkour-tag.png",
     "recordista": "PeteZahHutt",
     "melhorPontuacao": 103,
-    "tipoDoRecorde": "Mais jogadores pegos"
+    "tipoDoRecorde": "Most players tagged"
   },
   {
     "nome": "Parkour Warrior",
-    "regras": "Percurso de parkour dividido em fases com checkpoints. Quanto mais longe o jogador chegar no tempo limite, mais moedas ganha.",
+    "regras": "Contestants complete as many parkour courses of various difficulties as possible within the time limit.",
     "mapa": "parkour-warrior.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -89,7 +89,7 @@
   },
   {
     "nome": "Railroad Rush",
-    "regras": "Jogo de quebra-cabeça em equipe: cada time constrói o trilho mais longo possível antes de o tempo acabar. O ouro coletado paga os trilhos e equipamentos, e carrinhos com TNT explodem as portas dos checkpoints para o time avançar.",
+    "regras": "Teams have contestants work together and create the longest railroad track using rails.",
     "mapa": "railroad-rush.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -97,15 +97,15 @@
   },
   {
     "nome": "Rocket Spleef Rush",
-    "regras": "Os jogadores usam lança-foguetes para destruir o chão embaixo dos adversários. O último a ficar em pé vence.",
+    "regras": "Contestants use an elytra to keep up with crumbling platforms while using a rocket launcher to eliminate others.",
     "mapa": "rocket-spleef-rush.png",
     "recordista": "Antfrost",
     "melhorPontuacao": 10,
-    "tipoDoRecorde": "Mais eliminações"
+    "tipoDoRecorde": "Most eliminations"
   },
   {
     "nome": "Sands of Time",
-    "regras": "Os times entram numa tumba para coletar moedas e precisam sair antes de a areia do tempo acabar, ou perdem o que coletaram.",
+    "regras": "Teams are put into a procedurally-generated dungeon where they must collect coins inside. The teams' playtime is determined by a sand timer of their own, and they can extend that time using sands found in the dungeon.",
     "mapa": "sands-of-time.png",
     "recordista": "Sem recorde",
     "melhorPontuacao": 0,
@@ -113,34 +113,34 @@
   },
   {
     "nome": "Skyblockle",
-    "regras": "Cada time começa numa ilha no céu e precisa construir pontes e lutar contra os outros times. O último time vivo vence.",
+    "regras": "Each team starts on an island in the sky and has to build bridges and fight the other teams. The last team alive wins.",
     "mapa": "skyblockle.png",
     "recordista": "Technoblade",
     "melhorPontuacao": 27,
-    "tipoDoRecorde": "Mais eliminações"
+    "tipoDoRecorde": "Most eliminations"
   },
   {
     "nome": "Sky Battle",
-    "regras": "Todos começam em ilhas no céu. É preciso coletar recursos, fugir da borda que se fecha e eliminar os outros jogadores.",
+    "regras": "Teams collect items and fight on floating islands above the void with a shrinking border.",
     "mapa": "sky-battle.png",
     "recordista": "Sapnap",
     "melhorPontuacao": 92,
-    "tipoDoRecorde": "Mais eliminações"
+    "tipoDoRecorde": "Most eliminations"
   },
   {
     "nome": "Survival Games",
-    "regras": "Os jogadores lootam baús num mapa grande e lutam entre si. O último time sobrevivente vence.",
+    "regras": "Teams are put into a battle royale and must collect items across the map while the border gradually shrinks toward the center of the map.",
     "mapa": "survival-games.png",
     "recordista": "Sapnap",
     "melhorPontuacao": 36,
-    "tipoDoRecorde": "Mais eliminações"
+    "tipoDoRecorde": "Most eliminations"
   },
   {
     "nome": "TGTTOSAWAF",
-    "regras": "To Get To The Other Side: os jogadores atravessam mapas cheios de obstáculos. Quem chega antes ao outro lado ganha mais moedas.",
+    "regras": "Short for \"To Get To The Other Side And Whack A Fan\", contestants must make their way across an obstacle course while being able to hit other players into said obstacles to sabotage them.",
     "mapa": "tgttosawaf.png",
     "recordista": "CaptainSparklez",
     "melhorPontuacao": 114,
-    "tipoDoRecorde": "Mais conclusões"
+    "tipoDoRecorde": "Most completions"
   }
 ]

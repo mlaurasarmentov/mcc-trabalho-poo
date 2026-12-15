@@ -40,6 +40,9 @@ public class ApiCampeonato implements HttpHandler {
             resultado.addProperty("apelido", jogador.getNome());
             resultado.addProperty("time", campeonato.timeDoJogador(jogador).getNome());
             resultado.addProperty("moedas", jogador.getMoedas());
+            resultado.addProperty("pronomes", jogador.getPronomes());
+            resultado.addProperty("nacionalidade", jogador.getNacionalidade());
+            resultado.addProperty("descricao", jogador.getDescricao());
             jogadores.add(resultado);
         }
         dados.add("jogadores", jogadores);

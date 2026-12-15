@@ -105,10 +105,35 @@ public class LeitorMcc {
                 nomes.add(nome);
                 Jogador jogador = new Jogador(nomes.size(), nome);
                 jogador.aumentarMoedas(inteiro(individuais, nome));
+                aplicarPerfil(jogador);
                 integrantes.add(jogador);
             }
             campeonato.adicionarTime(new Time(cor, inteiro(pontos, cor), integrantes));
         }
+    }
+
+    // Pronomes, nacionalidade e descrição vêm de perfis.json. Campo vazio fica sem valor.
+    private void aplicarPerfil(Jogador jogador) throws IOException {
+        try (InputStream arquivo = getClass().getResourceAsStream("/perfis.json")) {
+            if (arquivo == null) {
+                return;
+            }
+            JsonObject perfis = new Gson().fromJson(
+                    new String(arquivo.readAllBytes(), StandardCharsets.UTF_8), JsonObject.class);
+            if (perfis == null || !perfis.has(jogador.getNome())) {
+                return;
+            }
+            JsonObject perfil = objeto(perfis, jogador.getNome());
+            jogador.setPronomes(texto(perfil, "pronomes"));
+            jogador.setNacionalidade(texto(perfil, "nacionalidade"));
+            jogador.setDescricao(texto(perfil, "descricao"));
+        }
+    }
+
+    private String texto(JsonObject dados, String campo) {
+        JsonElement valor = dados.get(campo);
+        return valor == null || !valor.isJsonPrimitive() || valor.getAsString().isBlank()
+                ? null : valor.getAsString().strip();
     }
 
     private void carregarRodadas(JsonObject dados, Campeonato campeonato) throws IOException {

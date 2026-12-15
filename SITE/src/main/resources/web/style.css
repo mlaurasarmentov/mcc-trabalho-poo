@@ -79,14 +79,13 @@ a { color: inherit; text-decoration: none; }
 .esp-titulo { font-weight: 700; margin-bottom: 10px; }
 .esp-titulo img { width: 32px; height: 32px; object-fit: contain; vertical-align: middle; image-rendering: pixelated; }
 .esp-bolas { display: flex; gap: 6px; justify-content: center; }
-.esp-bolas i { width: 18px; height: 18px; border-radius: 50%; background: #707075; }
+.esp-bolas img { width: 28px; height: 28px; }
 
-/* Painel: branco apenas quando a aba está selecionada; senão, escondido */
-.painel { background: #fff; color: #111; border-radius: 8px; padding: 18px; min-height: 380px; }
-.painel[hidden] { display: block; background: var(--card); color: transparent; }
+/* Painel: cinza com o ranking de jogadores; branco só com Game Predictions selecionado */
+.painel { background: var(--card); border-radius: 8px; padding: 18px; min-height: 380px; }
+.painel.previsoes { background: #fff; color: #111; }
 .painel-titulo { font-weight: 800; font-size: 15px; text-align: center; }
 .painel-titulo img { width: 28px; height: 28px; object-fit: contain; vertical-align: middle; }
-.painel[hidden] img { visibility: hidden; }
 
 .rodape { background: #000; text-align: center; padding: 28px 0 24px; }
 .rodape-logo { display: block; width: 140px; margin: 0 auto 18px; }
@@ -96,3 +95,39 @@ a { color: inherit; text-decoration: none; }
   .barra, .grade { grid-template-columns: 1fr; }
   .pagina { padding: 12px; }
 }
+
+.jogo-info { font-size: 11px; line-height: 1.5; color: var(--suave); }
+.jogo-times[hidden] { display: none; }
+.jogo-info:not([hidden]) { margin-top: 8px; }
+.jogo-btn { color: var(--texto); font-weight: 800; min-width: 34px; }
+
+.individual-lista { list-style: none; max-height: 390px; overflow-y: auto; margin-top: 10px; }
+.individual-lista li { display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 6px; border-radius: 6px; cursor: pointer; font-size: 12px; }
+.individual-lista li:hover, .individual-lista li.on { background: var(--borda); }
+.individual-lista .time-icone { width: 20px; height: 20px; }
+.individual-moedas { margin-left: auto; color: var(--suave); }
+
+/* Fotos dos jogadores sempre redondas, inclusive nas bolinhas dos times */
+img.foto { border-radius: 50%; object-fit: cover; }
+.avatar img.foto, .individual-lista img.foto { object-fit: cover; }
+.bolas i { width: 20px; height: 20px; cursor: pointer; }
+.bolas i img { display: block; width: 100%; height: 100%; }
+.bolas i.on { box-shadow: 0 0 0 2px var(--ouro); }
+
+/* Só o jogador selecionado tem borda, na cor do time (--cor-time vem do app.js) */
+.bolas i { border: 2px solid transparent; overflow: hidden; }
+.bolas i.on { background: var(--cor-time); border-color: var(--cor-time); box-shadow: none; }
+.destaque-topo { text-shadow: 0 1px 3px rgba(0, 0, 0, .6); } /* legível em cores claras */
+
+/* Palpite do time vencedor */
+.titulo-previsoes img { margin-right: 10px; }
+.palpite-pergunta { margin: 18px 0 10px; text-align: center; font-weight: 700; }
+.palpite-times { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.palpite-times button { display: flex; align-items: center; gap: 6px; padding: 7px 8px; border: 2px solid #ddd; border-radius: 6px; background: #fff; color: #111; font-size: 11px; font-weight: 700; text-align: left; cursor: pointer; }
+.palpite-times button img { width: 22px; height: 22px; object-fit: contain; }
+.palpite-times button:hover { border-color: var(--cor-time); }
+.palpite-times button[aria-pressed="true"] { border-color: var(--cor-time); background: var(--cor-time); color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .6); }
+.palpite-escolha { margin-top: 14px; text-align: center; font-size: 12px; color: #555; }
+
+.destaque-nacionalidade { font-weight: 700; margin-bottom: 6px; }
+.destaque-descricao { color: var(--suave); line-height: 1.5; margin-bottom: 10px; max-height: 90px; overflow-y: auto; white-space: pre-line; }
